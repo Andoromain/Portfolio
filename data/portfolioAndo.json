@@ -60,8 +60,8 @@
             ],
             "imageSrc": "/images/projects/socket-chat.webp",
             "imageAlt": "Socket Chat : conversation en thème sombre sur PC et conversation sur Android",
-            "url": "https://github.com/andoajpr2/socket-chat-releases",
-            "status": "Bureau et mobile",
+            "url": "https://github.com/Andoromain/socket-python",
+            "status": "Open source",
             "featured": true
         },
         {
@@ -114,8 +114,8 @@
             ],
             "imageSrc": "/images/projects/family-depense.webp",
             "imageAlt": "Tableau de bord de Family Dépense : solde actuel, entrées et dépenses du mois, évolution sur 6 mois",
-            "url": "",
-            "status": "Projet personnel"
+            "url": "https://github.com/Andoromain/FAMILY-DEPENSEV2",
+            "status": "Open source"
         },
         {
             "title": "ProLang",
